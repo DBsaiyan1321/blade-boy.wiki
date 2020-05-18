@@ -1,14 +1,14 @@
 Day 1 and 2
-Main Character 
+- Main Character 
 
 Day 3
-Enemies
+- Enemies
 
 Day 4
-Finish enemies and start levels
+- Finish enemies and start levels
 
 Day 5
-Levels 
+- Levels 
 
 Bonus Features: 
 - Power ups
